@@ -1,0 +1,19 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f7f8fa;
+  margin: 2rem;
+}
+
+h1, h2 { color: #333; }
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 0.8rem;
+}
+.card:hover { transform: translateY(-3px); }
+
+.grade {
+  font-weight: bold;
+}

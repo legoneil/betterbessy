@@ -1,0 +1,11 @@
+{
+  "courses": [
+    { "id": 1, "title": "Algebra I", "section": "Period 1", "letter": "A+", "grade": "97%" },
+    {"id": 2, "title": "Spanish 1A", "section": "Period 2", "letter": "A", "grade": "95%"},
+    { "id": 3, "title": "English 7", "section": "Period 3", "grade": "91%" },
+    { "id": 4, "title": "Game Design", "section": "Period 4", "grade": "95%" },
+    { "id": 5, "title": "Science", "section": "Period 5", "grade": "95%" },
+    { "id": 6, "title": "History", "section": "Period 7", "grade": "92%" }
+
+  ]
+}
